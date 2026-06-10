@@ -1,0 +1,31 @@
+company_name,contact_name,contact_role,contact_email_or_phone,confidence_score,source,needs_human_review,review_reasons
+Cedar Ridge Plumbing LLC,Daniel Ortega,Owner,d.ortega@cedarridgeplumbing.com,95,mock://registry/ne/cedar-ridge-plumbing;mock://listing/cedar-ridge-plumbing;mock://enrichment/cedar-ridge-plumbing,false,
+Bayview Auto Repair,Karen Liu,Owner,karen@bayviewauto.com,80,mock://registry/wa/bayview-auto-repair;mock://enrichment/bayview-auto-repair,false,
+Sunbelt Roofing Co,,,,50,mock://listing/sunbelt-roofing;mock://enrichment/sunbelt-roofing,true,no_decision_maker_identified;generic_contact_only;below_threshold
+Riverside Print & Sign,,,,10,mock://enrichment/riverside-print-sign,true,no_decision_maker_identified;generic_contact_only;below_threshold
+Magnolia Family Dental,Dr. Patel,,,25,mock://listing/magnolia-family-dental,true,single_uncorroborated_source;below_threshold
+Northgate HVAC Services,Thomas Reed,Registered Agent,,40,mock://registry/oh/northgate-hvac,true,role_not_decision_maker;single_uncorroborated_source;no_contact_channel;below_threshold
+Pioneer Landscaping Inc,Maria Gomez,President,maria@pioneerlandscaping.com,95,mock://registry/id/pioneer-landscaping;mock://listing/pioneer-landscaping;mock://enrichment/pioneer-landscaping,false,
+Harbor Light Electric,Sean Murphy,Owner,+1-508-555-0160,90,mock://registry/ma/harbor-light-electric;mock://listing/harbor-light-electric,false,
+Summit Pest Control,,,,10,mock://enrichment/summit-pest-control,true,no_decision_maker_identified;generic_contact_only;below_threshold
+Greenfield Catering Group,Angela Brooks,Owner,a.brooks@greenfieldcater.com,90,mock://registry/mo/greenfield-catering;mock://enrichment/greenfield-catering,false,
+Lakeside Auto Glass,Jeff,manager,,45,mock://listing/lakeside-auto-glass;mock://enrichment/lakeside-auto-glass,true,below_threshold
+Ironclad Welding Shop,Robert Kowalski,Owner,bob@ironcladweld.com,95,mock://registry/pa/ironclad-welding;mock://listing/ironclad-welding;mock://enrichment/ironclad-welding,false,
+Coastal Breeze Pool Service,Tina Alvarez,Manager,,45,mock://registry/fl/coastal-breeze-pool,true,single_uncorroborated_source;conflicting_evidence;no_contact_channel;below_threshold
+Redwood Cabinetry,,,,0,,true,no_candidates
+Anchor Marine Supply,,,,25,mock://enrichment/anchor-marine,true,no_decision_maker_identified;generic_contact_only;below_threshold
+Desert Sky Solar,,,,0,,true,no_candidates
+Brookside Veterinary Clinic,Dr. Emily Hart,Owner,emily.hart@brooksidevet.com,95,mock://registry/tn/brookside-vet;mock://listing/brookside-vet;mock://enrichment/brookside-vet,false,
+Cornerstone Masonry,,,,0,,true,no_candidates
+Velvet Thread Tailoring,,,,0,,true,no_candidates
+Frontier Towing & Recovery,,,,0,,true,no_candidates
+Blue Heron Landscaping,,,,0,,true,no_candidates
+Ace Mobile Locksmith,,,,0,,true,no_candidates
+Maple Leaf Bakery,,,,25,mock://listing/maple-leaf-bakery,true,no_decision_maker_identified;below_threshold
+Granite Peak Surveying,,,,0,,true,no_candidates
+Tidewater Plumbing & Heating,George Whitfield,Owner,g.whitfield@tidewaterph.com,90,mock://registry/va/tidewater-plumbing;mock://enrichment/tidewater-plumbing,false,
+Sierra Vista Auto Body,,,,0,,true,no_candidates
+Hometown Hardware Co,,,,10,mock://enrichment/hometown-hardware,true,no_decision_maker_identified;generic_contact_only;below_threshold
+Evergreen Tree Care,,,,0,,true,no_candidates
+Liberty Sign & Awning,,,,0,,true,no_candidates
+Crescent Moon Cafe,,,,0,,true,no_candidates
