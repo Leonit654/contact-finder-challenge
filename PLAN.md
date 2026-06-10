@@ -146,3 +146,28 @@ documented legitimate-interest assessment, and no vendor enrichment.
    - What changes: an existing vendor → its IDs become the canonical company key and the waterfall
      reorders around its strengths; a suppression list → becomes a pre-filter stage that runs
      before any lookup.
+
+---
+
+## Post-clarification addendum (Stage B — written after reading CLARIFICATIONS.md)
+
+What the clarifications changed in the plan above, and what they confirmed:
+
+1. **Persona priority corrected.** I assumed owner-first; the actual order is **AP manager →
+   owner/founder → CFO/finance lead → office manager**. Ranking is implemented in that order.
+   For this dataset of micro-businesses, registries rarely surface AP staff, so owner remains the
+   practical top hit — the "owner usually *is* accounts payable" case from the plan.
+2. **Threshold fixed at 70, with mandated behavior**: `confidence < 70` → empty
+   `contact_email_or_phone` + `needs_human_review = true`. This replaces my "tunable threshold"
+   assumption. My review-capacity question stays unanswered; the stated success metric confirms
+   the plan's precision-over-recall stance (a high review rate on hard rows is a good result).
+3. **Sources are exactly the three mock providers** (registry / listing / enrichment) behind the
+   adapter interface from the plan — they map 1:1 onto source kinds 1–4. The inference tier
+   (email-pattern guessing) is dropped: out of scope with mocks only. `provider_confidence` from
+   the enrichment mock is treated as the vendor's self-report, never as my score (plan rule:
+   vendors are leads to verify, not verification).
+4. **US B2B only confirmed** → the per-row GDPR path from the plan is not built in this slice.
+5. **Opt-out/suppression is mandatory**, not hypothetical (my question 4) → promoted to a built
+   pre-filter stage that runs before any lookup.
+6. **Still unanswered: who consumes the output** (my question 1) → my stated default stands:
+   human-in-the-loop outreach, conservative auto-accept.
