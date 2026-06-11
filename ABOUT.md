@@ -21,7 +21,7 @@ design let the LLM decide when a multi-step task was complete; I replaced that w
 completion checks in the graph state, because the model grading its own work was exactly the
 failure mode we were hired to remove.
 
-## Your last project (structured — this is the pre-filter)
+## My last Project- Ask AT&T
 
 Agentic AI assistant workflows for an enterprise telecom client at CGI (LangGraph + RAG).
 
